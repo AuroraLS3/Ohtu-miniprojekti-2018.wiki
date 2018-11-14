@@ -1,7 +1,7 @@
 - Käyttäjä voi tallentaa tietoja lukuvinkkiin
     - Käyttäjä voi tallentaa otsikon, kirjoittajan
     - Käyttäjä voi tallentaa kuvauksen
-    - urlin,
+    - urlin
     - mahdollisesti kommentteja ja muistiin panoja
     - aiheeseen liittyviä kirjoja
     - asettaa vinkin kategoriaan
