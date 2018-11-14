@@ -14,7 +14,7 @@
 ajankohdan
 
 - webkäyttöliittymä
-- monen käyttänjän käytettävyys
+- monen käyttäjän käytettävyys
 - paikallinen sovellus
 
 - kirjan lisääminen isbn-numeron perusteella
