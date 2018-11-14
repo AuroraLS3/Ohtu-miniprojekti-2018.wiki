@@ -9,6 +9,7 @@
 - Käyttäjä voi muokata lisäämiään lukuvinkkejä
 - Käyttäjä voi selata kaikkia vinkkejä
   - Vinkkejä voi selata hakutermien perusteella
+    - nimen perusteella
     -aihe, kirjoittaja, tyyppi, luettu, lukematta
 - Käyttäjä näkee onko hän lukenut lukuvinkin ja mahdollisesti
 ajankohdan
